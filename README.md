@@ -1,3 +1,8 @@
+## About me
+ 
+I build across software, game dev, infrastructure, and creative tooling.
+Currently focussing on AI, Data Analysis and Machine Learning.
+
 ## Tech Stack
 
 ### Languages
@@ -17,9 +22,15 @@
 ![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-111111?style=for-the-badge&logo=davinciresolve&logoColor=233A51)
 ![GIMP](https://img.shields.io/badge/GIMP-111111?style=for-the-badge&logo=gimp&logoColor=5C5543)
 
+### AI
+![PyTorch](https://img.shields.io/badge/PyTorch-111111?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-111111?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![A1111](https://img.shields.io/badge/A1111-111111?style=for-the-badge)
+![ComfyUI](https://img.shields.io/badge/ComfyUI-111111?style=for-the-badge)
+
 ### Infrastructure / Data
 ![Tailscale](https://img.shields.io/badge/Tailscale-111111?style=for-the-badge&logo=tailscale&logoColor=FFFFFF)
 ![SQLite](https://img.shields.io/badge/SQLite-111111?style=for-the-badge&logo=sqlite&logoColor=003B57)
 
 ### Tools
-![OpenClaw](https://img.shields.io/badge/OpenClaw-111111?style=for-the-badge&logo=githubcopilot&logoColor=FFFFFF)
+![OpenClaw](https://img.shields.io/badge/OpenClaw-111111?style=for-the-badge) 🦞
