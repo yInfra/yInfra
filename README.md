@@ -33,4 +33,4 @@ Currently focussing on AI, Data Analysis and Machine Learning.
 ![SQLite](https://img.shields.io/badge/SQLite-111111?style=for-the-badge&logo=sqlite&logoColor=003B57)
 
 ### Tools
-![OpenClaw 🦞](https://img.shields.io/badge/OpenClaw_🦞-111111?style=for-the-badge)
+![🦞 OpenClaw](https://img.shields.io/badge/OpenClaw_🦞-111111?style=for-the-badge)
